@@ -8,8 +8,8 @@ Atualmente estou a cursar a pós-graduação em Engenharia de Qualidade e Teste 
 Também tenho Licenciatura em Educação Artística com Habilitação em Música e  possuo uma bagagem profissional diversa, que une comunicação, pensamento crítico e base técnica sólida.
 Para mim, qualidade é o que o utilizador espera, as vezes sem saber, quando faz uso de um sistema. A qualidade faz parte do seu pensamento e imaginário e cabe a nós, equipa de desenvolvimento, fazer com que a experiência de utilização atinja ou supere a sua expectativa.
 
-[Meu LinkedIn](https://www.linkedin.com/in/taisadiasl/)
-[Meu Porfólio](https://tai-diasl.github.io/portfolio/)
+Porfólio: [Taís Dias](https://tai-diasl.github.io/portfolio/) <br>
+LinkedIn: [Taís Dias](https://www.linkedin.com/in/taisadiasl/)
 
 <div align="center">
 
